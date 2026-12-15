@@ -218,3 +218,99 @@ article li + li {
 article strong {
 	font-weight: 600;
 }
+
+/* ---------- Schémas des articles (SVG en ligne, couleurs du thème) ---------- */
+
+article figure.diagram {
+	margin: 2.25rem 0;
+}
+
+article figure.diagram svg {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+article figure.diagram figcaption {
+	margin-top: 0.6rem;
+	font-size: 0.85rem;
+	line-height: 1.5;
+	color: var(--muted);
+	text-align: center;
+}
+
+.d-box {
+	fill: var(--bg-raised);
+	stroke: var(--border);
+	stroke-width: 1.2;
+}
+
+.d-box.accent {
+	stroke: var(--accent);
+	stroke-width: 1.6;
+}
+
+.d-box.sage {
+	stroke: var(--sage);
+	stroke-width: 1.6;
+}
+
+.d-box.ghost {
+	fill: none;
+	stroke-dasharray: 5 4;
+}
+
+.d-t {
+	fill: var(--fg);
+	font-family: var(--font-ui);
+	font-size: 13px;
+}
+
+.d-s {
+	fill: var(--muted);
+	font-family: var(--font-ui);
+	font-size: 11px;
+}
+
+.d-a {
+	fill: var(--accent);
+	font-family: var(--font-ui);
+	font-size: 11px;
+}
+
+.d-line {
+	fill: none;
+	stroke: var(--muted);
+	stroke-width: 1.4;
+}
+
+.d-line.accent {
+	stroke: var(--accent);
+}
+
+.d-head {
+	fill: var(--muted);
+}
+
+.d-bar-accent {
+	fill: var(--accent);
+}
+
+.d-bar-sage {
+	fill: var(--sage);
+}
+
+.d-bar-muted {
+	fill: var(--muted);
+	opacity: 0.55;
+}
+
+.d-band {
+	fill: var(--mark);
+	opacity: 0.55;
+}
+
+.d-rule {
+	stroke: var(--border);
+	stroke-width: 1;
+}
